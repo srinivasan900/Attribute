@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+            background-color: rgb(0, 0, 8);
+            width: 100px;
+            height: 100px;
+            font-weight: bold;
+            font-family: 'Times New Roman', Times, serif;
+            transition: 5s;
+        }
+        .new{
+            width:1300px;
+            text-align: center;
+            padding-top: 100px;
+            font-weight: bolder;
+            color: black;
+            
+        }
+    </style>
+</head>
+<body>
+    <div id="box">hi iam srinivasan front end developer</div>
+    <button onclick="change()">increase width</button>
+<script>
+    var box = document.getElementById("box")
+    function change()
+    {
+        box.setAttribute("class","new");
+        box.style.backgroundColor = "crimson";
+        
+    }
+</script>
+</body>
+</html>
